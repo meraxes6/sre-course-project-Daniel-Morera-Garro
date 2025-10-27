@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Mac / IDEs
+.DS_Store
+.idea/
+.vscode/
+
+# Node/grafana exports
+*.tmp
+
+# Kubernetes
+*.log
+
