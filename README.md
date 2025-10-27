@@ -2,20 +2,20 @@
 
 This project deploys a **FastAPI** app exposing **Prometheus metrics** at `/metrics`, integrated into Kubernetes with **Prometheus**, **Grafana**, and **Alertmanager** using the `kube-prometheus-stack` Helm chart. This README is fully adapted for **local environment with Colima on macOS**.
 
-## ✨ Features
+##  Features
 - FastAPI app with metrics: **request rate**, **errors**, and **latency histogram**.
 - Kubernetes manifests: `Deployment`, `Service`, `ServiceMonitor`.
 - PrometheusRule alerts: **HighErrorRate** and **HighLatencyP95**.
 - Grafana dashboard ready to import.
 - Works on Colima (easily portable to k3d/kind/EKS/AKS/GKE).
 
-## 🧰 Requirements
+##  Requirements
 - macOS with **Colima** (`brew install colima`)
 - **kubectl** (`brew install kubectl`)
 - **Docker** CLI (runtime provided by Colima)
 - **Helm v3** (`brew install helm`)
 
-## 🚀 Quickstart (Colima on macOS)
+##  Quickstart (Colima on macOS)
 
 ```bash
 # 1) Start Colima with Kubernetes
